@@ -1,0 +1,28 @@
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 4.453840594767067e-12, "err_R": 1.7001255545544484e-11, "err_NW": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 6.657078834857089e-12, "err_R": 1.955120800985749e-11, "err_NW": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 7.972018743729472e-15, "err_R": 2.0253236808393795e-14, "err_NW": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 2.154599660467425e-16, "err_R": 9.911158438150154e-15, "err_NW": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 6.3355413274270455e-12, "err_R": 9.22015722196541e-11, "err_NW": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 8.371253404680271e-12, "err_R": 6.133113733609683e-10, "err_NW": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 7.536316162386192e-13, "err_R": 2.3678731107019087e-11, "err_NW": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 4.963443771670958e-16, "err_R": 1.285531936862778e-13, "err_NW": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_closed", "lam": 2.0, "err": 1.8270745687929686e-16, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_exact", "lam": 2.0, "err": 1.8270745687929683e-16, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}

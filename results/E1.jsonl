@@ -1,0 +1,420 @@
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 5.968330376251671e-11, "err_R": 2.954979914066434e-12, "err_NW": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 1.2562651653004335e-11, "err_R": 1.5646273799389838e-11, "err_NW": 1.7103678220564107e-16, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 0.0, "err_R": 2.64222252680951e-15, "err_NW": 1.7614816845396735e-16, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 3.522963369079347e-16, "err_R": 1.8953542925646886e-13, "err_NW": 1.7614816845396735e-16, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_closed", "lam": 2.0, "err": 1.4308111730929968e-16, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "kl_exact", "lam": 8.0, "err": 2.0341318766336085e-16, "exp": "E1", "seed": 0, "config": "None", "key": "E1|None|0"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 5.921003112210152e-12, "err_R": 5.692252967382242e-12, "err_NW": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 5.095281563389545e-12, "err_R": 5.261798226786004e-12, "err_NW": 1.6042067764591477e-16, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 0.0, "err_R": 2.1559109991021186e-14, "err_NW": 1.6843054680485302e-16, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 0.0, "err_R": 3.537041482901913e-15, "err_NW": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "kl_exact", "lam": 8.0, "err": 1.9328074026632698e-16, "exp": "E1", "seed": 1, "config": "None", "key": "E1|None|1"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 4.179060088275612e-12, "err_R": 3.239505595361189e-12, "err_NW": 0.0, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 2.5649043304985153e-11, "err_R": 3.169872108367247e-11, "err_NW": 1.6295867306021217e-16, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 4.609203183642881e-12, "err_R": 7.561252832717011e-12, "err_NW": 3.483244423686288e-16, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 0.0, "err_R": 9.623299886980565e-15, "err_NW": 0.0, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 3, "config": "None", "key": "E1|None|3"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 3.403983870018956e-11, "err_R": 1.3887164743197475e-11, "err_NW": 0.0, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 1.1231759019939119e-10, "err_R": 9.161724590894775e-12, "err_NW": 1.6453655743139209e-16, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.713329978734072e-16, "err_R": 1.713329978734072e-16, "err_NW": 1.713329978734072e-16, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 3.4266599574681446e-16, "err_R": 2.0217293749062055e-14, "err_NW": 1.7133299787340723e-16, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "kl_closed", "lam": 2.0, "err": 1.3396247474513202e-16, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "kl_exact", "lam": 2.0, "err": 1.3396247474513204e-16, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 6, "config": "None", "key": "E1|None|6"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 3.6053156879181707e-12, "err_R": 2.60716724114786e-12, "err_NW": 0.0, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 1.534779182149488e-10, "err_R": 4.5556416579030337e-10, "err_NW": 0.0, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.6422934612504626e-16, "err_R": 4.926880383751388e-15, "err_NW": 0.0, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 0.0, "err_R": 4.811919841463855e-14, "err_NW": 0.0, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 4, "config": "None", "key": "E1|None|4"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 6.247167130305204e-11, "err_R": 3.1487393556209337e-11, "err_NW": 0.0, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 5.6994007022650914e-11, "err_R": 1.944527218417465e-11, "err_NW": 0.0, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 3.3975027715566754e-16, "err_R": 1.6987513857783377e-16, "err_NW": 1.6987513857783377e-16, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 1.698751385778338e-16, "err_R": 3.397502771556676e-16, "err_NW": 0.0, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "kl_closed", "lam": 2.0, "err": 1.4021272265215354e-16, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 5, "config": "None", "key": "E1|None|5"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 2.4766455358790913e-12, "err_R": 2.9026468617605318e-12, "err_NW": 0.0, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 3.091414480946739e-10, "err_R": 4.337777895597972e-11, "err_NW": 0.0, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 7.271425332590622e-13, "err_R": 4.128782729498445e-12, "err_NW": 1.5977643007230547e-16, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 7.994943622110186e-16, "err_R": 1.5798008597289729e-13, "err_NW": 0.0, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 2, "config": "None", "key": "E1|None|2"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 3.994190489944457e-11, "err_R": 1.5001979288242554e-11, "err_NW": 0.0, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 7.76526865318678e-11, "err_R": 7.704959333967169e-11, "err_NW": 1.5992924746648668e-16, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 2.9819419110630644e-13, "err_R": 1.6361290047153779e-12, "err_NW": 0.0, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 0.0, "err_R": 5.1181513721111e-13, "err_NW": 1.676982756261828e-16, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 7, "config": "None", "key": "E1|None|7"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 6.320030245212464e-12, "err_R": 1.963527797957001e-11, "err_NW": 1.3609902115150555e-16, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 3.555483282389606e-11, "err_R": 1.5199600797733873e-10, "err_NW": 0.0, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.884782471321859e-12, "err_R": 1.122900203877185e-12, "err_NW": 1.600256810427797e-16, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 4.811843939949538e-16, "err_R": 1.4756321415845248e-14, "err_NW": 1.6039479799831791e-16, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "kl_exact", "lam": 8.0, "err": 1.8089583032653872e-16, "exp": "E1", "seed": 8, "config": "None", "key": "E1|None|8"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 7.218338780404221e-11, "err_R": 9.576628269032073e-11, "err_NW": 0.0, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 3.472900607516565e-11, "err_R": 4.601187381511817e-12, "err_NW": 0.0, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.5185396615764262e-16, "err_R": 4.968358064745751e-12, "err_NW": 3.0370793231528525e-16, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 0.0, "err_R": 1.5185396615764262e-16, "err_NW": 0.0, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 10, "config": "None", "key": "E1|None|10"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 2.9284343728078126e-12, "err_R": 2.8701064492621155e-12, "err_NW": 1.4331185146362986e-16, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 1.3391214537626097e-11, "err_R": 7.262602292303618e-11, "err_NW": 1.650160138214698e-16, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.8392428617903286e-13, "err_R": 1.027659662908224e-12, "err_NW": 1.7286117122089554e-16, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 1.7286913196070416e-16, "err_R": 6.914765278428166e-16, "err_NW": 0.0, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "kl_exact", "lam": 2.0, "err": 1.3381293835894596e-16, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 15, "config": "None", "key": "E1|None|15"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 3.1167139928502816e-12, "err_R": 5.039317398261039e-11, "err_NW": 0.0, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 1.0877818555948981e-11, "err_R": 1.0577701702537491e-10, "err_NW": 0.0, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.6070887558169522e-16, "err_R": 1.6070887558169523e-15, "err_NW": 1.6070887558169522e-16, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 1.6070887558169522e-16, "err_R": 0.0, "err_NW": 1.6070887558169522e-16, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "kl_closed", "lam": 8.0, "err": 1.880023065261967e-16, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 9, "config": "None", "key": "E1|None|9"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 1.484156604607547e-11, "err_R": 2.980001136924816e-12, "err_NW": 2.8028603620436567e-16, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 6.808404617796219e-11, "err_R": 2.5691894013517164e-11, "err_NW": 0.0, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.5524546889179078e-16, "err_R": 1.0867182822425355e-15, "err_NW": 0.0, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 1.5524546889179078e-16, "err_R": 4.657364066753723e-16, "err_NW": 1.5524546889179078e-16, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "kl_exact", "lam": 8.0, "err": 1.862782927128436e-16, "exp": "E1", "seed": 12, "config": "None", "key": "E1|None|12"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 8.26661338040616e-11, "err_R": 1.0003865265248549e-11, "err_NW": 0.0, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 2.3342743079844116e-11, "err_R": 1.2526379340287046e-11, "err_NW": 0.0, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.589210537316157e-16, "err_R": 6.674684256727859e-15, "err_NW": 0.0, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 0.0, "err_R": 3.178421074632314e-16, "err_NW": 0.0, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 14, "config": "None", "key": "E1|None|14"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 7.929198107613345e-11, "err_R": 1.5664976546371497e-11, "err_NW": 0.0, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 3.996698995892434e-12, "err_R": 8.020388347163859e-11, "err_NW": 0.0, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 6.098736142140361e-12, "err_R": 3.1965145767137727e-12, "err_NW": 1.9857828022077237e-16, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 0.0, "err_R": 1.5965289749278097e-15, "err_NW": 1.995661218659762e-16, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "kl_closed", "lam": 8.0, "err": 4.1119334636692863e-16, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "kl_exact", "lam": 8.0, "err": 2.0555493234837515e-16, "exp": "E1", "seed": 11, "config": "None", "key": "E1|None|11"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 9.611512798930435e-12, "err_R": 7.037544955998549e-12, "err_NW": 0.0, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 1.009375225128207e-10, "err_R": 2.66873225661525e-11, "err_NW": 0.0, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 4.9632147364316e-13, "err_R": 4.6671863839598665e-12, "err_NW": 1.8771613980452347e-16, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 5.2566055356238754e-15, "err_R": 1.5018872958925359e-15, "err_NW": 0.0, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "kl_exact", "lam": 2.0, "err": 1.4639234347202166e-16, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "kl_exact", "lam": 8.0, "err": 2.077992485951977e-16, "exp": "E1", "seed": 13, "config": "None", "key": "E1|None|13"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 4.556370463453283e-12, "err_R": 1.6536177245915874e-11, "err_NW": 1.176232145869139e-16, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 1.6552013932738926e-11, "err_R": 8.508295363394836e-12, "err_NW": 2.605590544311519e-16, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 3.705370911171652e-15, "err_R": 1.3723595967302416e-16, "err_NW": 1.3723595967302416e-16, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 2.7447191934604836e-16, "err_R": 3.019191112806532e-15, "err_NW": 2.7447191934604836e-16, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "kl_closed", "lam": 2.0, "err": 1.238165900266108e-16, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 16, "config": "None", "key": "E1|None|16"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 8.382618845173368e-12, "err_R": 2.3010331361744516e-11, "err_NW": 1.5225622720817656e-16, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 1.7196426441523192e-11, "err_R": 8.112654431855975e-12, "err_NW": 1.6266626093990686e-16, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 0.0, "err_R": 1.0874336233488025e-14, "err_NW": 1.7539251989496814e-16, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 1.7539251989496822e-16, "err_R": 3.3324578780043958e-15, "err_NW": 1.7539251989496822e-16, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "kl_closed", "lam": 8.0, "err": 1.9884350976867643e-16, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "kl_exact", "lam": 8.0, "err": 1.9884350976867638e-16, "exp": "E1", "seed": 18, "config": "None", "key": "E1|None|18"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 8.425695937557637e-11, "err_R": 1.2086613050765477e-10, "err_NW": 0.0, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 2.1856785394884187e-11, "err_R": 1.1214304929548179e-11, "err_NW": 0.0, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 3.161799932263706e-16, "err_R": 1.5650909664705343e-14, "err_NW": 3.161799932263706e-16, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 2.8456199390373348e-15, "err_R": 0.0, "err_NW": 0.0, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 19, "config": "None", "key": "E1|None|19"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 1.0060132293686154e-11, "err_R": 3.51080250790701e-12, "err_NW": 0.0, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 4.600893760538955e-11, "err_R": 1.40096655360742e-11, "err_NW": 1.5524207189479857e-16, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.6215019866417378e-16, "err_R": 0.0, "err_NW": 0.0, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 1.6215019866417375e-16, "err_R": 5.563373316167801e-13, "err_NW": 1.6215019866417375e-16, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "kl_closed", "lam": 2.0, "err": 1.3093900930295843e-16, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "kl_closed", "lam": 8.0, "err": 1.8307081189272293e-16, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "kl_exact", "lam": 8.0, "err": 1.8307081189272293e-16, "exp": "E1", "seed": 17, "config": "None", "key": "E1|None|17"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 5.593345893954354e-11, "err_R": 7.284375851775083e-12, "err_NW": 0.0, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 2.9240239906262946e-12, "err_R": 1.287760282155047e-11, "err_NW": 2.7862442142324975e-16, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 2.8999436277583075e-16, "err_R": 1.4499718138791537e-16, "err_NW": 1.4499718138791537e-16, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 1.449971813879154e-16, "err_R": 5.799887255516616e-16, "err_NW": 1.449971813879154e-16, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "kl_closed", "lam": 8.0, "err": 1.8206050050979318e-16, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 20, "config": "None", "key": "E1|None|20"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 1.9932030551053694e-12, "err_R": 1.8896221206708338e-11, "err_NW": 0.0, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 9.821000909944151e-12, "err_R": 3.428467465965831e-11, "err_NW": 0.0, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 7.301655184943082e-13, "err_R": 1.1363970881762935e-12, "err_NW": 0.0, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 1.6434930340764926e-16, "err_R": 9.860958204458955e-16, "err_NW": 0.0, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 21, "config": "None", "key": "E1|None|21"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 5.129010566152977e-12, "err_R": 1.246927662781351e-10, "err_NW": 0.0, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 2.026370327754797e-11, "err_R": 4.82438714743477e-12, "err_NW": 1.520545621354882e-16, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 3.202799020457245e-16, "err_R": 1.0714964122939712e-12, "err_NW": 1.6013995102286225e-16, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 0.0, "err_R": 8.006997551143111e-16, "err_NW": 1.6013995102286223e-16, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "kl_exact", "lam": 8.0, "err": 1.891355259103831e-16, "exp": "E1", "seed": 23, "config": "None", "key": "E1|None|23"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 3.4895007739238806e-11, "err_R": 8.762746277242557e-11, "err_NW": 1.5282909046778875e-16, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 4.462712943819714e-12, "err_R": 1.3462653169749757e-11, "err_NW": 0.0, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.7284679668330897e-10, "err_R": 4.494456795993974e-12, "err_NW": 0.0, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 1.813193708929137e-16, "err_R": 3.626387417858274e-16, "err_NW": 1.813193708929137e-16, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 22, "config": "None", "key": "E1|None|22"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 1.072416835766e-10, "err_R": 9.253177535269087e-11, "err_NW": 0.0, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 5.4096771986190604e-11, "err_R": 1.1224842365518018e-11, "err_NW": 1.6896740073335166e-16, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.72856911765482e-16, "err_R": 1.123569926475633e-14, "err_NW": 0.0, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 0.0, "err_R": 7.605704117681209e-15, "err_NW": 0.0, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "kl_closed", "lam": 2.0, "err": 1.3567054839857856e-16, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "kl_exact", "lam": 8.0, "err": 1.9503341852591064e-16, "exp": "E1", "seed": 24, "config": "None", "key": "E1|None|24"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 3.0442733181249653e-12, "err_R": 8.308846890661697e-11, "err_NW": 0.0, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 3.7753406552217035e-12, "err_R": 2.2700879644910392e-11, "err_NW": 0.0, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 4.780817754975299e-16, "err_R": 1.1155241428275698e-14, "err_NW": 0.0, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 1.5936059183250996e-16, "err_R": 3.83740305132684e-13, "err_NW": 0.0, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "kl_exact", "lam": 8.0, "err": 1.8707479177435289e-16, "exp": "E1", "seed": 26, "config": "None", "key": "E1|None|26"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 1.6264712669064295e-11, "err_R": 9.284562010124569e-12, "err_NW": 0.0, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 8.218683608340184e-11, "err_R": 6.688691731736464e-11, "err_NW": 0.0, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.7636249731942592e-12, "err_R": 3.6921417121749736e-12, "err_NW": 0.0, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 0.0, "err_R": 1.206671597152884e-14, "err_NW": 1.4365138061343855e-16, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 25, "config": "None", "key": "E1|None|25"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 6.080060104231925e-11, "err_R": 1.3616211959460036e-11, "err_NW": 0.0, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 7.551666093790269e-12, "err_R": 1.8262195895548565e-10, "err_NW": 0.0, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.728789040084722e-16, "err_R": 1.0617703647488338e-11, "err_NW": 1.728789040084722e-16, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 3.4575780801694447e-16, "err_R": 4.149093696203334e-15, "err_NW": 1.7287890400847223e-16, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 28, "config": "None", "key": "E1|None|28"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 1.5018080076049932e-12, "err_R": 6.706327079306177e-12, "err_NW": 0.0, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 6.938951436667763e-11, "err_R": 7.536942257669145e-12, "err_NW": 0.0, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 3.65880536110014e-16, "err_R": 9.175186204030821e-12, "err_NW": 0.0, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 3.6588053611001386e-16, "err_R": 1.920872814577573e-14, "err_NW": 1.8294026805500693e-16, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 27, "config": "None", "key": "E1|None|27"}
+{"check": "reduction", "penalty": "tv", "caps": true, "err_P": 2.268723266599178e-11, "err_R": 5.762384094006257e-12, "err_NW": 0.0, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "zero_transport", "penalty": "tv", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "zero_transport", "penalty": "tv", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "reduction", "penalty": "quad", "caps": true, "err_P": 1.4732515378683163e-11, "err_R": 1.113798401839137e-10, "err_NW": 1.6979203598888028e-16, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "zero_transport", "penalty": "quad", "predicted": true, "observed": 1.0, "correct": true, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "zero_transport", "penalty": "quad", "predicted": false, "observed": 0.0, "correct": true, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "reduction", "penalty": "kl", "caps": true, "err_P": 1.0567878360856098e-15, "err_R": 3.522626120285366e-16, "err_NW": 0.0, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "reduction", "penalty": "kl", "caps": false, "err_P": 3.5226261202853654e-16, "err_R": 3.01483956504623e-12, "err_NW": 3.5226261202853654e-16, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "kl_closed", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "kl_exact", "lam": 0.5, "err": 0.0, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "kl_closed", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "kl_exact", "lam": 2.0, "err": 0.0, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "kl_closed", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}
+{"check": "kl_exact", "lam": 8.0, "err": 0.0, "exp": "E1", "seed": 29, "config": "None", "key": "E1|None|29"}

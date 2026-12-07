@@ -1,0 +1,52 @@
+nohup: ignoring input
+E1: 0 jobs (30 already done), 8 workers
+E2s: 0 jobs (30 already done), 8 workers
+E7: 0 jobs (120 already done), 8 workers
+  [warning] NY road network not found, family D is skipped
+E3a: 0 jobs (1080 already done), 8 workers
+E6: 0 jobs (540 already done), 8 workers
+  [warning] NY road network not found, family D is skipped
+E3b: 0 jobs (720 already done), 6 workers
+E2: 0 jobs (120 already done), 4 workers
+  [warning] NY road network not found, family D is skipped
+E4: 0 jobs (180 already done), 4 workers
+/workspaces/UOT/experiments/summarize.py:161: Pandas4Warning: 'bool' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  macros['EthreeLBValid'] = f"{int(df.lb_valid.fillna(True).sum())}/{len(df)}"
+/workspaces/UOT/experiments/summarize.py:162: Pandas4Warning: 'bool' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  macros['EthreeBregmanOK'] = f"{int(mino.bregman_ok.fillna(True).sum())}/{len(mino)}"
+written to /workspaces/UOT/results/summary
+  EoneKLClosedMax = $4.1\times10^{-16}$
+  EoneKLExactMax = $2.1\times10^{-16}$
+  EoneReductionMax = $4.6\times10^{-10}$
+  EoneZeroTransport = 120/120
+  EsevenSlopeBound = 0.50
+  EsevenSlopeErr = 0.72
+  EthreeBoundRatio = 133
+  EthreeBoundRatioQ = 47--445
+  EthreeBregmanOK = 1080/1080
+  EthreeCertMax = $1.4\times10^{-4}$
+  EthreeIdentityMax = $4.8\times10^{-16}$
+  EthreeImproveMedian = 170
+  EthreeLBValid = 2160/2160
+  EthreeSpeedupClarabel = 4.77
+  EthreeTrueMax = $2.4\times10^{-7}$
+  EthreebCertMax = $1.1\times10^{-4}$
+  EthreebNMax = 3000
+  EthreebSlope = 2.14
+  EtwoErrMax = $4.4\times10^{-10}$
+  EtwoSlopeklclarabel = 1.06
+  EtwoSlopekldefault = 0.90
+  EtwoSlopeklnewton = 0.90
+  EtwoSlopekluncappedbrent = 0.76
+  EtwoSlopekluncappedclosed = 0.80
+  EtwoSlopekluniformbrent = 0.89
+  EtwoSlopekluniformexact = 0.94
+  EtwoSlopequadclarabel = 1.08
+  EtwoSlopequaddefault = 0.95
+  EtwoSlopequadmedian = 0.92
+  EtwoSlopetvclarabel = 1.11
+  EtwoSlopetvdefault = 1.06
+  EtwoSlopetvmedian = 1.03
+  EtwoStable = 120/120
+  EtwoStableErr = $3.9\times10^{-16}$
+  NumSeeds = 30

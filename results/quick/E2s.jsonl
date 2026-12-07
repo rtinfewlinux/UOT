@@ -1,0 +1,8 @@
+{"factor": 1.0, "finite": true, "err": 0.0, "resid_G": 6.244080985574706e-16, "exp": "E2s", "seed": 0, "config": "None", "key": "E2s|None|0"}
+{"factor": 0.1, "finite": true, "err": 1.7078848491948236e-16, "resid_G": 5.772879592314106e-16, "exp": "E2s", "seed": 0, "config": "None", "key": "E2s|None|0"}
+{"factor": 0.01, "finite": true, "err": 2.169354656794701e-16, "resid_G": 6.360304550409857e-16, "exp": "E2s", "seed": 0, "config": "None", "key": "E2s|None|0"}
+{"factor": 0.001, "finite": true, "err": 0.0, "resid_G": 5.598953709840977e-16, "exp": "E2s", "seed": 0, "config": "None", "key": "E2s|None|0"}
+{"factor": 1.0, "finite": true, "err": 0.0, "resid_G": 1.9032765418934932e-15, "exp": "E2s", "seed": 1, "config": "None", "key": "E2s|None|1"}
+{"factor": 0.1, "finite": true, "err": 0.0, "resid_G": 4.47172253000699e-16, "exp": "E2s", "seed": 1, "config": "None", "key": "E2s|None|1"}
+{"factor": 0.01, "finite": true, "err": 0.0, "resid_G": 0.0, "exp": "E2s", "seed": 1, "config": "None", "key": "E2s|None|1"}
+{"factor": 0.001, "finite": true, "err": 0.0, "resid_G": 0.0, "exp": "E2s", "seed": 1, "config": "None", "key": "E2s|None|1"}
